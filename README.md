@@ -1,16 +1,16 @@
-# 🫁 Pneumonia Detection Model
+#  Pneumonia Detection Model
 
 A deep learning-based pneumonia detection system trained on chest X-ray images using **FastAI** and **ResNet** architecture. The model classifies chest X-rays to detect the presence of pneumonia.
 
 ---
 
-## 📌 Project Overview
+## Project Overview
 
 Pneumonia is a life-threatening lung infection that can be detected through chest X-ray analysis. This project automates that detection using a Convolutional Neural Network (CNN), achieving high accuracy on a labeled dataset of chest X-ray images.
 
 ---
 
-## 🗂️ Dataset
+##  Dataset
 
 - **Source:** Chest X-Ray Images (Pneumonia) dataset
 - **Format:** ZIP archive extracted from Google Drive (`Mini.zip`)
@@ -30,7 +30,7 @@ chest_xray/
 
 ---
 
-## 🧠 Model Architecture
+## Model Architecture
 
 - **Framework:** FastAI (built on PyTorch)
 - **Base Model:** ResNet (pretrained on ImageNet)
@@ -39,7 +39,7 @@ chest_xray/
 
 ---
 
-## ⚙️ Tech Stack
+## Tech Stack
 
 | Tool | Purpose |
 |------|---------|
@@ -51,7 +51,7 @@ chest_xray/
 
 ---
 
-## 🚀 How to Run
+## How to Run
 
 ### 1. Clone the Repository
 ```bash
@@ -76,7 +76,7 @@ Open `Pneumonia_Detection.ipynb` in **Google Colab** and run all cells.
 
 ---
 
-## 📊 Results
+## Results
 
 The model was trained using FastAI's `vision_learner` with transfer learning on chest X-ray images and evaluated on a held-out test set.
 
@@ -84,7 +84,7 @@ The model was trained using FastAI's `vision_learner` with transfer learning on 
 
 ---
 
-## 📁 Repository Structure
+##  Repository Structure
 
 ```
 Pneumonia-Detection-model/
@@ -97,7 +97,7 @@ Pneumonia-Detection-model/
 
 ---
 
-## 🔒 Important Security Note
+## Important Security Note
 
 **Never hardcode credentials or tokens in your notebook.** Use environment variables or GitHub Secrets instead:
 
@@ -108,13 +108,9 @@ token = os.environ.get("GITHUB_TOKEN")
 
 ---
 
-## 👩‍💻 Author
+## Author
 
 **Saloni Chakraborty**  
 GitHub: [@dev-saloni](https://github.com/dev-saloni)
 
----
 
-## 📄 License
-
-This project is open-source and available under the [MIT License](LICENSE).
