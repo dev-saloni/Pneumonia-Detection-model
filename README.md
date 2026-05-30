@@ -95,12 +95,6 @@ Pneumonia-Detection-model/
 
 > **Note:** `pneumonia_model.pkl` is excluded from version control via `.gitignore` due to its large file size.
 
----
-
-## Important Security Note
-
-**Never hardcode credentials or tokens in your notebook.** Use environment variables or GitHub Secrets instead:
-
 ```python
 import os
 token = os.environ.get("GITHUB_TOKEN")
